@@ -1,0 +1,4 @@
+cff-version: 1.2.0
+message: "If you use the ultrasound sample data, please cite its original dataset. The source-code project is a deployment prototype."
+title: "SonoEdge: Edge-Oriented Ultrasound AI Inference"
+type: software

@@ -1,0 +1,54 @@
+# Build output
+build/
+build-*/
+out/
+cmake-build-*/
+
+# Python
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model weights and generated engines
+*.pt
+*.pth
+*.onnx
+*.engine
+*.plan
+
+# Dataset archives and private/large data
+*.zip
+data/raw/
+data/full/
+data/private/
+
+# Generated outputs (keep documented benchmark CSVs if intentionally committed)
+results/*.jpg
+results/*.png
+results/*.mp4
+
+# Local environment files
+.env
+
+# Local ultrasound dataset and test images
+data/ultrasound_raw/
+data/test.jpg
+data/test_coco.jpg
+
+# Local backups
+CMakeLists.backup.txt
+src/*backup*.cpp
+src/*.backup.cpp
+src/main_before_function_restore.cpp
+
+# Local build directory
+build-opencv/
+
+data/__MACOSX/
